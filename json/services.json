@@ -1,0 +1,332 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "hero": {
+        "title": "Contracting & Industrial",
+        "description": "We specialize in delivering high-quality industrial, civil, electro-mechanical, and automation solutions. From design and engineering to execution and maintenance, our contracting division ensures reliable results across sectors such as oil & gas, agriculture, food production, and infrastructure.",
+        "features": [
+          "Civil Construction",
+          "Electro-Mechanical (MEP)",
+          "Steel Fabrication & Structures",
+          "Industrial Equipment Installation",
+          "Automation & Maintenance"
+        ],
+        "image": "assets/imgs/services/ci-1.jpg"
+      },
+      "approach": {
+        "subtitle": "Our proven execution method",
+        "title": "From concept to commissioning, we ensure quality, safety, and timely delivery in every project.",
+        "stepsCount": "04",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Discovery & Planning",
+            "text": "We start by understanding client requirements, conducting feasibility studies, and defining scope, cost, and timelines."
+          },
+          {
+            "number": "02",
+            "title": "Design & Engineering",
+            "text": "Our engineering teams prepare detailed designs covering civil, structural, electro-mechanical, and IT systems."
+          },
+          {
+            "number": "03",
+            "title": "Execution & Installation",
+            "text": "We handle construction, equipment installation, automation integration, and commissioning with strict QA/QC practices."
+          },
+          {
+            "number": "04",
+            "title": "Maintenance & Support",
+            "text": "We provide ongoing industrial maintenance, spare parts supply, and technical support to ensure long-term reliability."
+          }
+        ]
+      },
+      "features": [
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-01.webp",
+          "title": "Civil & Structural Works",
+          "text": "Slip-forming for silos and chimneys, feed mills, flour mills, warehouses, poultry sheds, and road works."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-02.webp",
+          "title": "Electro-Mechanical Systems",
+          "text": "Installation, testing, and commissioning of grain silos, food factories, and milling industries, including pumps, mixers, and filters."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-03.webp",
+          "title": "Automation & Industrial Solutions",
+          "text": "Automation for industrial projects and machines to optimize efficiency and performance."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-04.webp",
+          "title": "Steel Fabrication",
+          "text": "Custom-designed steel sheds, hangars, and erection works for diverse industrial requirements."
+        }
+      ],
+      "values": {
+        "image": "assets/imgs/services/ci-2.jpg",
+        "title": "Delivering excellence in contracting & industrial solutions",
+        "stats": [
+          {
+            "number": "50+",
+            "text": "Projects successfully executed across Saudi Arabia in contracting and industrial sectors."
+          },
+          {
+            "number": "77M SAR",
+            "text": "Total value of completed projects delivered with quality, safety, and client satisfaction."
+          },
+          {
+            "number": "6+",
+            "text": "Years of experience providing trusted services in civil, industrial, and electro-mechanical works."
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "hero": {
+        "title": "Information Technology",
+        "description": "Our IT division delivers innovative technology solutions to support modern industries and organizations. From ELV systems and network infrastructure to software development, digital marketing, and integrated security systems, we ensure scalable and future-ready IT services.",
+        "features": [
+          "ELV Systems & Networks",
+          "Software & Mobile Development",
+          "Integrated Security Solutions",
+          "Digital Marketing & Creative Media",
+          "Cloud & Data Services"
+        ],
+        "image": "assets/imgs/services/it-1.jpg"
+      },
+      "approach": {
+        "subtitle": "Our digital-first execution model",
+        "title": "We design, deploy, and manage smart IT systems that empower businesses with efficiency, scalability, and security.",
+        "stepsCount": "04",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Consultation & Planning",
+            "text": "We begin with requirement analysis, IT audits, and planning for network, software, and security solutions."
+          },
+          {
+            "number": "02",
+            "title": "System Design & Development",
+            "text": "Our IT experts design ELV systems, software, mobile apps, and integrated communication infrastructures tailored to client needs."
+          },
+          {
+            "number": "03",
+            "title": "Implementation & Integration",
+            "text": "We deploy IT systems, configure networks, install security solutions, and integrate applications for seamless performance."
+          },
+          {
+            "number": "04",
+            "title": "Ongoing Support & Optimization",
+            "text": "We provide managed services, cloud support, digital marketing, and continuous optimization to ensure lasting success."
+          }
+        ]
+      },
+      "features": [
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-01.webp",
+          "title": "ELV & Networking",
+          "text": "Design and implementation of ELV systems, fiber optics, wireless deployment, and data network infrastructure."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-02.webp",
+          "title": "Software & Applications",
+          "text": "Custom software solutions, mobile application development, BIM systems, DevOps, and cloud engineering."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-03.webp",
+          "title": "Integrated Security",
+          "text": "Advanced security systems including CCTV, RFID access control, fire alarms, intrusion detection, and perimeter safety solutions."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-04.webp",
+          "title": "Creative & Digital Solutions",
+          "text": "Branding, UI/UX, 3D animations, SEO, social media marketing, films, drone shots, and corporate video production."
+        }
+      ],
+      "values": {
+        "image": "assets/imgs/services/it-2.jpg",
+        "title": "Delivering innovation in information technology",
+        "stats": [
+          {
+            "number": "100+",
+            "text": "IT solutions deployed across industries including manufacturing, communications, and corporate sectors."
+          },
+          {
+            "number": "30+",
+            "text": "Clients served with end-to-end IT services from systems integration to software development and digital marketing."
+          },
+          {
+            "number": "6+",
+            "text": "Years of experience delivering technology-driven solutions across Saudi Arabia."
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "hero": {
+        "title": "Manpower Supply",
+        "description": "We provide skilled, certified, and experienced professionals to support projects across industrial, civil, and infrastructure sectors. From engineers and technicians to QA/QC staff and equipment operators, our manpower solutions ensure efficiency, safety, and quality in every assignment.",
+        "features": [
+          "Certified Professionals",
+          "Engineers & Technicians",
+          "QA/QC & HSE Staff",
+          "Heavy Equipment Operators",
+          "Trained Labor & Support Staff"
+        ],
+        "image": "assets/imgs/services/ms-1.jpg"
+      },
+      "approach": {
+        "subtitle": "Our workforce deployment process",
+        "title": "We ensure that the right people with the right skills are placed in the right projects for maximum efficiency and safety.",
+        "stepsCount": "04",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Needs Assessment",
+            "text": "We analyze project requirements to identify the type and number of skilled personnel needed."
+          },
+          {
+            "number": "02",
+            "title": "Selection & Certification",
+            "text": "We provide certified manpower, including engineers, operators, and technicians, ensuring compliance with industry standards."
+          },
+          {
+            "number": "03",
+            "title": "Deployment & Supervision",
+            "text": "Personnel are deployed on-site with proper orientation and supervision to ensure smooth operations."
+          },
+          {
+            "number": "04",
+            "title": "Ongoing Support",
+            "text": "We offer continuous monitoring, replacements when required, and support to maintain workforce efficiency."
+          }
+        ]
+      },
+      "features": [
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-01.webp",
+          "title": "Certified Professionals",
+          "text": "API, TWI, AMPP certified specialists for technical and industrial projects."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-02.webp",
+          "title": "Engineers & Technicians",
+          "text": "Mechanical, electrical, and civil engineers along with skilled technicians for industrial operations."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-03.webp",
+          "title": "QA/QC & HSE Staff",
+          "text": "Quality assurance, quality control, and health, safety & environment staff to maintain high standards."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-04.webp",
+          "title": "Equipment Operators & Labor",
+          "text": "Heavy equipment operators, drivers, trained laborers, and support staff for smooth project execution."
+        }
+      ],
+      "values": {
+        "image": "assets/imgs/services/ms-2.jpg",
+        "title": "Delivering reliable manpower solutions",
+        "stats": [
+          {
+            "number": "500+",
+            "text": "Skilled professionals supplied across Saudi Arabia for civil, industrial, and infrastructure projects."
+          },
+          {
+            "number": "100+",
+            "text": "Certified specialists deployed including API, TWI, and AMPP professionals."
+          },
+          {
+            "number": "6+",
+            "text": "Years of proven expertise in manpower supply services supporting contracting and industrial sectors."
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "hero": {
+        "title": "Transport Services",
+        "description": "Our transport division provides secure and reliable Full Truck Load (FTL) solutions across Saudi Arabia. We specialize in oversized and heavy haul cargo, ensuring safe handling, route control, and regulatory compliance for industrial machinery and construction equipment.",
+        "features": [
+          "Full Truck Load (FTL)",
+          "Oversized & Heavy Haul Cargo",
+          "Route & Permit Compliance",
+          "Experienced Transport Crews",
+          "Secure Cargo Handling"
+        ],
+        "image": "assets/imgs/services/ts-1.jpg"
+      },
+      "approach": {
+        "subtitle": "Our logistics execution model",
+        "title": "From planning to delivery, we ensure every shipment is handled with precision, compliance, and safety.",
+        "stepsCount": "04",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Planning & Permits",
+            "text": "We assess cargo requirements, secure permits, and plan the most efficient transport routes."
+          },
+          {
+            "number": "02",
+            "title": "Specialized Preparation",
+            "text": "Our team prepares transport equipment and ensures all regulatory and safety standards are met."
+          },
+          {
+            "number": "03",
+            "title": "Cargo Handling",
+            "text": "Oversized and heavy cargo is loaded, secured, and transported with professional handling and supervision."
+          },
+          {
+            "number": "04",
+            "title": "Safe & On-Time Delivery",
+            "text": "We ensure secure delivery with continuous monitoring, compliance checks, and timely arrival at the destination."
+          }
+        ]
+      },
+      "features": [
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-01.webp",
+          "title": "Full Truck Load (FTL)",
+          "text": "Comprehensive transport solutions for bulk shipments across Saudi Arabia."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-02.webp",
+          "title": "Heavy Haul Expertise",
+          "text": "Specialized handling of oversized and heavy industrial cargo with precision and safety."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-03.webp",
+          "title": "Regulatory Compliance",
+          "text": "Permit acquisition, route planning, and compliance with transport regulations."
+        },
+        {
+          "image": "assets/imgs/shape/ax-sd-fet-04.webp",
+          "title": "Experienced Crews",
+          "text": "Professional transport teams with proven expertise in handling complex logistics."
+        }
+      ],
+      "values": {
+        "image": "assets/imgs/services/ts-2.jpg",
+        "title": "Delivering reliable transport & logistics solutions",
+        "stats": [
+          {
+            "number": "200+",
+            "text": "Successful heavy and bulk cargo shipments executed across Saudi Arabia."
+          },
+          {
+            "number": "100%",
+            "text": "Compliance with transport permits, safety protocols, and industry standards."
+          },
+          {
+            "number": "6+",
+            "text": "Years of experience providing specialized FTL and heavy haul transport services."
+          }
+        ]
+      }
+    }
+  ]
+}

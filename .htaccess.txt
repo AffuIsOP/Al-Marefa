@@ -1,0 +1,9 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# If requested file or folder exists, serve it normally
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Otherwise, load the custom 404 page
+RewriteRule . /Al-marefa/404.php [L]
